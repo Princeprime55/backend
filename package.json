@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "a backend at megaworks",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -11,5 +12,8 @@
     "backend"
   ],
   "author": "prince",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
